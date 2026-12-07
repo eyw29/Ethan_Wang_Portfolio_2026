@@ -8,11 +8,11 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
-
-![Page 1]({{ "/assets/images/Portfolio-Page-1.png" | relative_url }}){: .inline-image-l}
-![Page 1]({{ "/assets/images/Portfolio-Page-2.png" | relative_url }}){: .inline-image-l}
-![Page 1]({{ "/assets/images/Portfolio-Page-3.png" | relative_url }}){: .inline-image-l}
-![Page 1]({{ "/assets/images/Portfolio-Page-4.png" | relative_url }}){: .inline-image-l}
+Hello Please help
+![Page 1]({{ "/assets/images/Portfolio-Page-1.jpg" | relative_url }}){: .inline-image-l}
+![Page 1]({{ "/assets/images/Portfolio-Page-2.jpg" | relative_url }}){: .inline-image-l}
+![Page 1]({{ "/assets/images/Portfolio-Page-3.jpg" | relative_url }}){: .inline-image-l}
+![Page 1]({{ "/assets/images/Portfolio-Page-4.jpg" | relative_url }}){: .inline-image-l}
 
 
 
