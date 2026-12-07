@@ -8,7 +8,8 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
-Hello Please help
+Thermodynamics calculations supporting a air conditioning refrigerant change from R-134a to R-1234yf.
+
 ![Page 1]({{ "/assets/images/Portfolio-Page-1.jpg" | relative_url }}){: .inline-image-l}
 ![Page 1]({{ "/assets/images/Portfolio-Page-2.jpg" | relative_url }}){: .inline-image-l}
 ![Page 1]({{ "/assets/images/Portfolio-Page-3.jpg" | relative_url }}){: .inline-image-l}
